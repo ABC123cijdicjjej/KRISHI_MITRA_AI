@@ -76,7 +76,8 @@ and more.
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/yourusername/Plant-Leaf-Disease-Detection-CNN.git
+git clone https://github.com/selvan-01/Plant-Leaf-Disease-Detection-CNN.git
+
 ```
 
 ---
