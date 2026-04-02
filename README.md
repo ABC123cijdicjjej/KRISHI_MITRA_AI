@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="thumbnail13.png" width="800">
+</p>
+
 # 🌿 Plant Leaf Disease Detection using CNN
 
 ## 📌 Project Overview
@@ -146,6 +150,13 @@ Predicted Disease: Tomato___Early_blight
 - Deploy model to **Cloud**
 
 ---
+
+
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/Plant-Leaf-Disease-Detection-CNN.git)
 
 ## 👨‍💻 Author
 
