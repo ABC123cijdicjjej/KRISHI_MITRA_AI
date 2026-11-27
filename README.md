@@ -1,170 +1,115 @@
-<p align="center">
-  <img src="thumbnail13.png" width="800">
-</p>
+# KRISHIMITRA AI
 
-# 🌿 Plant Leaf Disease Detection using CNN
+**Your Trusted, Multilingual Farming Companion**
 
-## 📌 Project Overview
-This project implements a **Deep Learning based Plant Leaf Disease Detection system** using a **Convolutional Neural Network (CNN)**.  
-The model is trained to classify plant leaf diseases from images using the **PlantVillage dataset**.
+KRISHIMITRA AI is an educational Streamlit application that combines an existing 25-class plant leaf CNN, image-quality checks, local crop observations and official agricultural resource links.
 
-The system can predict diseases from crops such as:
+## Team and attribution
 
-- Apple
-- Corn (Maize)
-- Grape
-- Potato
-- Tomato
+- **Student Developer & Integration:** SAVALAPURAM GUNAKARA RAO
+- **Institution:** AITAM College, Tekkali, Andhra Pradesh
+- **Original CNN model contributor:** S. Senthamil Selvan
+- **Original repository:** https://github.com/selvan-01/Plant-Leaf-Disease-Detection-CNN
 
-It detects **25 different plant disease classes** and identifies whether a plant leaf is healthy or infected.
+The original CNN model, architecture work and pretrained weights were provided by S. Senthamil Selvan. This project does not claim ownership of the original model, dataset or pretrained weights.
 
----
+## Features
 
-## 🧠 Technologies Used
+- Leaf upload and CNN prediction
+- Reliability Passport
+- New, previously unseen JPG/JPEG/PNG leaf-photo support
+- Preliminary Unknown / Unsupported Image warnings
+- SmartGrow educational guidance
+- Crop Health Timeline using SQLite
+- English, Telugu and Hindi interface strings
+- Text-based voice assistant fallback
+- Open-Meteo weather advisory
+- Official KVK/agriculture resource links
+- Feedback storage and local administrative review
+- Privacy-conscious observation storage
 
-- Python
+## Technologies
+
+- Python 3
 - TensorFlow / Keras
-- OpenCV
+- Streamlit
 - NumPy
-- Tkinter (GUI)
-- CNN (Convolutional Neural Network)
+- Pillow
+- OpenCV
+- SQLite
+- Open-Meteo API
 
+## Folder structure
 
----
-
-## ⚙️ Model Architecture
-
-The CNN model includes:
-
-- Multiple **Convolutional Layers**
-- **MaxPooling Layers**
-- **Batch Normalization**
-- **Dropout for regularization**
-- **Fully Connected Dense Layers**
-- **Softmax output layer**
-
-Input Image Size:
-```
-128 x 128 x 3
-```
-
-Output:
-```
-25 plant disease classes
-```
-
----
-
-## 📊 Dataset
-
-The model is trained using the **PlantVillage Dataset**, which contains thousands of labeled plant leaf images.
-
-Dataset Classes include:
-
-- Apple Scab
-- Apple Black Rot
-- Cedar Apple Rust
-- Corn Gray Leaf Spot
-- Grape Black Rot
-- Potato Early Blight
-- Tomato Bacterial Spot
-- Tomato Yellow Leaf Curl Virus
-- Tomato Mosaic Virus
-
-and more.
-
----
-
-## 🚀 How to Run the Project
-
-### 1️⃣ Clone the repository
-
-```
-git clone https://github.com/selvan-01/Plant-Leaf-Disease-Detection-CNN.git
-
-```
-
----
-
-### 2️⃣ Install dependencies
-
-```
-pip install -r requirements.txt
-```
-
----
-
-### 3️⃣ Train the Model
-
-```
-python Cnn_train_fin.py
-```
-
-This will train the CNN model and save:
-
-```
-model1.json
+```text
+app.py
 model1.h5
+model1.json
+Cnn_train_fin.py
+predict.py
+predict_GUI.py
+test_model.py
+evaluate_model.py
+PROJECT_AUDIT.md
+models/
+services/
+translations/
+pages/
+tests/
+data/
+dataset/
+testing_data/
 ```
 
----
+## Installation
 
-### 4️⃣ Test the Model
-
-```
-python predict.py
-```
-
----
-
-### 5️⃣ Run the GUI Application
-
-```
-python predict_GUI.py
+```powershell
+cd "C:\Users\S GUNAKARA RAO\Plant-Leaf-Disease-Detection-CNN"
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-A GUI window will open where you can:
+## Run locally
 
-- Browse a leaf image
-- Predict the disease
-
----
-
-## 📸 Example Output
-
-The system predicts the plant disease from the uploaded leaf image and displays the result.
-
-Example:
-
-```
-Predicted Disease: Tomato___Early_blight
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
----
+The application is normally available at `http://localhost:8501`.
 
-## 🎯 Future Improvements
+## Tests and checks
 
-- Add **Mobile App Integration**
-- Deploy using **Flask / Streamlit**
-- Improve accuracy using **Transfer Learning**
-- Deploy model to **Cloud**
+```powershell
+python -m compileall .
+python -m pip check
+python -m pytest -q tests
+```
 
----
+## Model evaluation
 
+The evaluation script reads test directories and does not retrain or overwrite `model1.h5`:
 
-## 🔗 Links
+```powershell
+.\.venv\Scripts\python.exe evaluate_model.py
+```
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
-- 🌍 [Portfolio](https://senthamill.vercel.app/)
-- 💻 [GitHub](https://github.com/selvan-01/Plant-Leaf-Disease-Detection-CNN.git)
+Run it to obtain actual test-set accuracy and per-class metrics. Model loading success is not a substitute for real-world field validation.
 
-## 👨‍💻 Author
+## Privacy and storage
 
-**S. Senthamil Selvan**
+Observations and feedback are stored locally in `data/krishimitra.db`. Uploaded photos are not copied to permanent storage unless a future explicit image-storage feature is implemented.
 
-- AI & Data Analytics Enthusiast
-- Computer Science Engineering Student
+Cloud deployments may have ephemeral local storage and should not be considered a permanent private database. Export important records before deployment restarts or teardown.
 
----
+## Limitations
 
-⭐ If you like this project, give it a star on GitHub!
+- Softmax confidence is not an independently verified diagnosis.
+- Weather data is informational and is not plant-disease evidence.
+- The voice assistant is currently text-only.
+- Expert and pesticide advice must be obtained through official agricultural professionals.
+- No real-world field accuracy claim is made.
+
+## Licensing status
+
+No license file was found in the audited repository. Source, model weights and dataset redistribution should not proceed publicly without establishing redistribution rights.

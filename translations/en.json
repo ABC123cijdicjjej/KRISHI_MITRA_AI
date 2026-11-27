@@ -1,0 +1,21 @@
+{
+  "app_name": "KRISHIMITRA AI",
+  "tagline": "Your Trusted, Multilingual Farming Companion",
+  "home": "Home",
+  "profile": "Farmer Profile",
+  "leaf_scan": "Leaf Health Scan",
+  "passport": "Reliability Passport",
+  "smartgrow": "SmartGrow",
+  "timeline": "Crop Health Timeline",
+  "voice": "Voice Assistant",
+  "weather": "Weather Advisory",
+  "expert": "Expert Connect",
+  "feedback": "Feedback",
+  "about": "About",
+  "upload": "Upload a clear plant leaf image",
+  "predict": "Analyze Leaf",
+  "limitation": "This model selects from 25 dataset categories. Its result is not an independently verified field diagnosis.",
+  "save": "Save observation",
+  "save_consent": "I consent to save this observation locally.",
+  "not_save_photos": "Only observation details are saved; uploaded photographs are not copied to permanent storage."
+}

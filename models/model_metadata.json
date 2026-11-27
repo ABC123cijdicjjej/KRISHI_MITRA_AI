@@ -1,0 +1,9 @@
+{
+  "model_name": "PlantVillage CNN",
+  "model_version": "model1.h5",
+  "input_shape": [128, 128, 3],
+  "output_classes": 25,
+  "pixel_preprocessing": "NEAREST resize; RGB; float32; no 1/255 division",
+  "trained_by": "S. Senthamil Selvan",
+  "integrated_by": "Savalapuram Gunakara Rao"
+}
